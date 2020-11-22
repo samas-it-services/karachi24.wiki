@@ -7,7 +7,7 @@ Welcome to the karachi24 wiki!
 ## 2 - Install visual studio code
 https://code.visualstudio.com
 
-## 3 - Setup gt bash
+## 3 - Setup git bash
 If you are on Windows, Please install git bash and set it up as your default shell 
 [How do I use Bash on Windows from the Visual Studio Code integrated terminal?](https://stackoverflow.com/questions/42606837/how-do-i-use-bash-on-windows-from-the-visual-studio-code-integrated-terminal/53479655)
 
