@@ -13,7 +13,7 @@ If you are on Windows, Please install git bash and set it up as your default she
 
 ## 4 - Git clone this repo and switch to dev branch
 ```
-git clone https://github.com/samas-it-services/karachi24.git && cd karachi24.git
+git clone https://github.com/samas-it-services/karachi24.git && cd karachi24
 git checkout dev
 ```
 Make sure to open the folder inside visual studio code
@@ -21,5 +21,5 @@ Make sure to open the folder inside visual studio code
 ## 5 - Install amplify cli
 https://docs.amplify.aws/cli/start/install
 
-
+## 6 - Use below configuration 
 
