@@ -1,16 +1,24 @@
 Welcome to the karachi24 wiki!
 
-# Setup instructions
+# Development Setup instructions
 
-## Setup AWS / or AWS Educator account
+## 1 - Setup AWS / or AWS Educator account
 
-## 1 - Install git bash if you are on windows
+## 2 - Install visual studio code
+https://code.visualstudio.com
 
-## 2 - Git clone this repo and open in visual studio code
-git clone https://github.com/samas-it-services/karachi24.git
-cd karachi24.git
+## 2 - If you are on Windows, Please install git bash and set it up as your default shell 
 
-## 3 - Install amplify cli
+[How do I use Bash on Windows from the Visual Studio Code integrated terminal?](https://stackoverflow.com/questions/42606837/how-do-i-use-bash-on-windows-from-the-visual-studio-code-integrated-terminal/53479655)
+
+## 4 - Git clone this repo and switch to dev branch
+```
+git clone https://github.com/samas-it-services/karachi24.git && cd karachi24.git
+git checkout dev
+```
+Make sure to open the folder inside visual studio code
+
+## 5 - Install amplify cli
 https://docs.amplify.aws/cli/start/install
 
 
