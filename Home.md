@@ -21,5 +21,9 @@ Make sure to open the folder inside visual studio code
 ## 5 - Install amplify cli
 https://docs.amplify.aws/cli/start/install
 
-## 6 - Use below configuration 
+## 6 - Run amplify configure
+Use below configuration 
+username: amplify-karachi24-us-west-2
+
+region: us-west-2 (oregon)
 
