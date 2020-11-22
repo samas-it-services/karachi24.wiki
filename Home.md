@@ -24,6 +24,5 @@ https://docs.amplify.aws/cli/start/install
 ## 6 - Run amplify configure
 Use below configuration 
 username: amplify-karachi24-us-west-2
-
 region: us-west-2 (oregon)
 
